@@ -27,7 +27,7 @@ function Footer() {
           </div>
           <div className="flex mb-2 items-center items-center gap-2">
             <img className="w-7" src="/imagenes/iconos/icono_whatsapp.svg" />
-            <p className="text-m"> +34 655644688</p>
+            <p className="text-m"> +34 -----</p>
           </div>
           <div className="flex mb-2 items-center items-center gap-2">
             <img className="w-7" src="/imagenes/iconos/icono_gmail.svg" />
